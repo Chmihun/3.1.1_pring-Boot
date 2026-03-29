@@ -15,7 +15,6 @@ public class UserDaoImp implements UserDao {
 
     @Override
     public List<User> getAllUsers() {
-        // HQL запрос "from User" работает, но лучше использовать "select u from User u"
         return entityManager.createQuery("select u from User u", User.class).getResultList();
     }
 
